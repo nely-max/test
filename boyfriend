@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Boyfriend</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 700px;
+            background: white;
+            border-radius: 30px;
+            padding: 50px 40px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            text-align: center;
+            animation: slideUp 0.8s ease-out;
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        h1 {
+            color: #667eea;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            animation: fadeInDown 1s ease-out;
+        }
+
+        .subtitle {
+            color: #764ba2;
+            font-size: 1.1em;
+            margin-bottom: 40px;
+            font-style: italic;
+        }
+
+        .gif-container {
+            margin: 40px 0;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(102, 126, 234, 0.3);
+            background: #f8f9fa;
+            min-height: 300px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .gif-container img {
+            max-width: 100%;
+            max-height: 400px;
+            object-fit: contain;
+        }
+
+        .gif-placeholder {
+            color: #999;
+            font-size: 1em;
+            padding: 30px;
+            text-align: center;
+        }
+
+        .messages {
+            margin: 40px 0;
+        }
+
+        .message {
+            background: linear-gradient(135deg, #667eea15 0%, #764ba215 100%);
+            padding: 25px;
+            margin: 20px 0;
+            border-radius: 15px;
+            border-left: 5px solid #667eea;
+            animation: fadeIn 1.5s ease-out;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .message:hover {
+            transform: translateX(10px);
+            box-shadow: 0 5px 20px rgba(102, 126, 234, 0.2);
+        }
+
+        .message p {
+            color: #333;
+            font-size: 1.1em;
+            line-height: 1.8;
+            margin: 10px 0;
+            font-weight: 500;
+        }
+
+        .message-icon {
+            font-size: 2em;
+            margin-bottom: 10px;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .signature {
+            margin-top: 40px;
+            padding-top: 30px;
+            border-top: 2px solid #667eea;
+            color: #764ba2;
+            font-size: 1.2em;
+            font-weight: bold;
+        }
+
+        .heart-animation {
+            animation: heartbeat 1.5s ease-in-out infinite;
+        }
+
+        @keyframes heartbeat {
+            0%, 100% {
+                transform: scale(1);
+            }
+            25% {
+                transform: scale(1.1);
+            }
+            50% {
+                transform: scale(1);
+            }
+        }
+
+        .floating {
+            display: inline-block;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0px);
+            }
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 30px 20px;
+            }
+
+            h1 {
+                font-size: 2em;
+            }
+
+            .message p {
+                font-size: 1em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1><span class="floating">💕</span> For You <span class="floating">💕</span></h1>
+        <p class="subtitle">A little reminder for my amazing boyfriend</p>
+
+        <!-- GIF Section -->
+        <div class="gif-container">
+            <img src="https://media.giphy.com/media/l0HlR_Qa2gE8TF3Nc/giphy.gif" alt="Love GIF" onerror="handleGifError()">
+            <div class="gif-placeholder" id="placeholder" style="display: none;">
+                Replace this with your GIF!<br>
+                Change the <code>src</code> URL in the image tag
+            </div>
+        </div>
+
+        <!-- Encouragement Messages -->
+        <div class="messages">
+            <div class="message">
+                <div class="message-icon">🌟</div>
+                <p><strong>You are incredible.</strong> The way you handle challenges, support others, and keep pushing forward inspires me every single day.</p>
+            </div>
+
+            <div class="message">
+                <div class="message-icon">💪</div>
+                <p><strong>You're stronger than you think.</strong> When things get tough, remember that you have overcome so much already. You've got this!</p>
+            </div>
+
+            <div class="message">
+                <div class="message-icon">✨</div>
+                <p><strong>You light up my life.</strong> Your smile, your laugh, your presence—it all means the world to me. Thank you for being you.</p>
+            </div>
+
+            <div class="message">
+                <div class="message-icon">🚀</div>
+                <p><strong>You're capable of amazing things.</strong> Don't doubt your potential. I believe in you completely, and I know you can achieve your dreams.</p>
+            </div>
+
+            <div class="message">
+                <div class="message-icon">❤️</div>
+                <p><strong>I'm so proud of you.</strong> Everything you do, every effort you make—I notice and I'm truly proud to be by your side.</p>
+            </div>
+
+            <div class="message">
+                <div class="message-icon">🎯</div>
+                <p><strong>Keep going.</strong> One step at a time, one day at a time. You're doing better than you realize. I'm always here for you.</p>
+            </div>
+        </div>
+
+        <div class="signature">
+            <p>All my love,</p>
+            <p>Your girlfriend <span class="heart-animation">💖</span></p>
+        </div>
+    </div>
+
+    <script>
+        function handleGifError() {
+            document.querySelector('.gif-container img').style.display = 'none';
+            document.getElementById('placeholder').style.display = 'block';
+        }
+
+        // Optional: Change the GIF URL here
+        window.changeGif = function(newUrl) {
+            document.querySelector('.gif-container img').src = newUrl;
+            document.querySelector('.gif-container img').style.display = 'block';
+            document.getElementById('placeholder').style.display = 'none';
+        };
+    </script>
+</body>
+</html>
